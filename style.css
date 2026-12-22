@@ -1,47 +1,38 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #eef3f8;
-  color: #222;
   margin: 0;
-  padding: 20px;
-}
-
-h1 {
+  background-color: #f4f4f9;
   text-align: center;
-  color: #1a4d80;
 }
 
-/* Flexbox puts the sections side by side */
-.container {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
+header {
+  background-color: #2b2d6e;
+  color: white;
+  padding: 15px;
 }
 
-.course {
-  width: 30%;
+nav a {
+  color: white;
+  margin: 0 10px;
+}
+
+img {
+  max-width: 100%;
+}
+
+section {
   background-color: white;
-  border: 2px solid #1a4d80;
-  border-radius: 8px;
-  margin: 10px 0;
-  padding: 20px;
+  margin: 15px auto;
+  padding: 15px;
+  max-width: 600px;
 }
 
-/* Pseudo-class: changes on mouse hover */
-.course:hover {
-  background-color: #fff6d5;
+table {
+  margin: auto;
+  border-collapse: collapse;
 }
 
-a:hover {
-  color: red;
-}
-
-/* Media query: for mobile screens */
-@media (max-width: 600px) {
-  .container {
-    flex-direction: column;
-  }
-  .course {
-    width: auto;
-  }
+th, td {
+  border: 1px solid #999;
+  padding: 8px 16px;
 }
