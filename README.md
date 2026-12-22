@@ -24,8 +24,6 @@ Download or clone this repository.
 Open any HTML file in a web browser.
 Live Website (Practical 5)
 
-https://YOUR-USERNAME.github.io/web_practicals/practical5/
-
-Technologies Used
+Technologies Used:
 
 HTML5, CSS3, JavaScript, GitHub Pages
